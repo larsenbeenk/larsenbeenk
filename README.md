@@ -34,7 +34,7 @@ I run [**Sunset Solutions**](https://www.sunsetsolutions.app/) with Oliver Russe
 **[Inside Sunset Solutions](https://www.sunsetsolutions.app/case-study)**  
 We built our studio site with React, TypeScript, Three.js and GSAP. Clients can now submit a project brief directly on the site instead of downloading a file and emailing it back.
 
-**[Estera](https://github.com/Latimust67/estera)**  
+**[Estera](https://github.com/larsenbeenk/estera)**  
 An open-source Mac app for simulating iPhone locations over USB. The preview lets you plan routes on a map, adjust travel speed and import GPX files.
 
 [More about me](https://www.sunsetsolutions.app/larsen-beenk) &nbsp; · &nbsp; [Design portfolio](https://www.behance.net/larsenbeenk)
